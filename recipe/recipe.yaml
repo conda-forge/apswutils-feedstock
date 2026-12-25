@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.5"
+  version: "0.1.7"
 
 package:
   name: apswutils
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/apswutils/apswutils-${{ version }}.tar.gz
-  sha256: 78f6b0f0246548fe62e35e7c575b3d2420262e5a187a94e9dbbe35465b930e19
+  sha256: 0d0bc998c15e912e8f031710c9daabc7d71d9d3d7ecc18ee71997f6ead1ecb71
 
 build:
   number: 0
@@ -25,6 +25,7 @@ requirements:
     - python >=${{ python_min }}
     - fastcore
     - apsw
+    - sqlite-minutils >=4.0.7
 
 tests:
   - python:
