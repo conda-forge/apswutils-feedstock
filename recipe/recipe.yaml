@@ -25,7 +25,7 @@ requirements:
     - python >=${{ python_min }}
     - fastcore
     - apsw
-    - sqlite-minutils >=4.0.7
+    - sqlite-minutils >=4.0.8
 
 tests:
   - python:
