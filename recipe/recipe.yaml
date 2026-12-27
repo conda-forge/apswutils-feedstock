@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.8"
+  version: "0.1.9"
 
 package:
   name: apswutils
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/apswutils/apswutils-${{ version }}.tar.gz
-  sha256: 7f0d3deeb29d1080a25039c5361b2c9e5e92c5c4e6bcf757e42a05c523909720
+  sha256: b3bf5771ac9019c9ca53ccf6f234832d96ffb0c436a50a89e9a7495b1f5b2494
 
 build:
   number: 0
